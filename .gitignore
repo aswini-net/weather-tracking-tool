@@ -1,0 +1,6 @@
+out/
+bin/
+*.class
+data/weather_history.json
+.DS_Store
+Thumbs.db
